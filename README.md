@@ -17,10 +17,7 @@ Instead of manually clicking through the AWS Console to launch an EC2 instance (
 
 ```
 terraform-ec2-lifecycle/
-├── main.tf          # Defines the AWS provider and EC2 instance resource
-├── variables.tf      # Input variables (region, instance type, AMI, etc.)
-├── outputs.tf        # Outputs instance ID / public IP after apply
-├── .gitignore         # Excludes state files and secrets from version control
+├── main.tf          # Defines the AWS provider and EC2 instance resource(region, instance type, AMI, etc.)
 └── README.md
 ```
 
