@@ -57,11 +57,7 @@ This exercise helped me understand why Infrastructure as Code matters in real De
 - Changes can be **reviewed before applying** (via `plan`)
 - Resources can be **torn down safely and completely** (via `destroy`), avoiding orphaned resources and surprise billing
 
-## 🔜 Next Steps
 
-- Move state file to a remote backend (S3 + DynamoDB for state locking)
-- Add more resources (VPC, Security Groups) as separate modules
-- Parameterize AMI/instance type per environment (dev/test/prod)
 
 ---
 *Part of my hands-on DevOps/Cloud learning journey — see my other projects on this profile.*
